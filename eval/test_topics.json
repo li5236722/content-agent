@@ -1,0 +1,15 @@
+{
+  "description": "10 个测试主题,涵盖消费/职场/学习/健康/科技 等常见社交内容场景",
+  "topics": [
+    {"topic": "30 岁前必须养成的 5 个理财习惯", "category": "理财", "platforms": ["xiaohongshu", "douyin", "wechat"]},
+    {"topic": "新手健身房 3 个月计划", "category": "健身", "platforms": ["xiaohongshu", "douyin", "wechat"]},
+    {"topic": "如何在两周内通过雅思 7 分", "category": "教育", "platforms": ["xiaohongshu", "douyin", "wechat"]},
+    {"topic": "敏感肌的早晚护肤流程", "category": "护肤", "platforms": ["xiaohongshu", "douyin"]},
+    {"topic": "AI 时代普通人如何不被淘汰", "category": "职场", "platforms": ["wechat", "xiaohongshu"]},
+    {"topic": "在上海如何用 200 元过一个周末", "category": "生活", "platforms": ["xiaohongshu", "douyin"]},
+    {"topic": "副业月入 3000 美金的真实路径", "category": "副业", "platforms": ["wechat", "xiaohongshu"]},
+    {"topic": "学 Python 的人为什么大多放弃了", "category": "学习", "platforms": ["wechat", "xiaohongshu"]},
+    {"topic": "宠物猫绝育前后需要注意什么", "category": "宠物", "platforms": ["xiaohongshu", "wechat"]},
+    {"topic": "iPhone 16 值不值得现在换", "category": "数码", "platforms": ["xiaohongshu", "douyin", "wechat"]}
+  ]
+}

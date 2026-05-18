@@ -1,0 +1,31 @@
+# 环境与密钥
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# 生成的内容(本地保留即可)
+outputs/
+
+# 评测产出
+eval/comparison_results.json
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 本地教程(不入库)
+运行指南.md
